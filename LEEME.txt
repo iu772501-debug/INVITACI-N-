@@ -1,0 +1,12 @@
+INVITACIÓN DANIELA - MARIPOSAS AZULES
+
+1. Extrae la carpeta del ZIP.
+2. Abre index.html en tu navegador.
+3. Los adornos tipo sticker, sin marco dorado y con bordes difuminados, están en img/:
+   - portada-superior.png: rosas y mariposas superiores, con transición suave.
+   - portada-inferior.png: decoración inferior ampliada, con transición suave.
+4. Agrega tus propios DIV dentro de las secciones correspondientes del index.html.
+5. No vuelvas a enlazar el CSS rosado antiguo: esta plantilla usa css/estilos.css.
+
+La parte central crece automáticamente según el contenido. La cabecera y el pie usan imágenes separadas, por lo que no se estiran para cubrir toda la página.
+La fecha de muestra se dejó como sábado 19 de diciembre de 2026 a las 16:00 Hrs.; cámbiala si corresponde.

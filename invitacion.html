@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#dceeff">
+  <title>Mis XV Años | Daniela</title>
+  <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="estilos2.css">
+
+</head>
+<body>
+   <button class="music-toggle" id="musicToggle" aria-label="Activar música">♫</button>
+
+<audio id="music" loop>
+    <source src="15.mp3" type="audio/mpeg">
+</audio>
+  <main class="invitacion">
+    <!-- CABECERA: recorte superior de la imagen original -->
+    <header class="cabecera" id="inicio" aria-label="Portada de la invitación">
+      <div class="titulo-portada">
+        <h1>Mis 15 Años</h1>
+        <p class="nombre">Dalba Fernanda Herrera Luna </p>
+        <span class="ornamento">✧ ❀ ✧</span>
+      </div>
+    </header>
+    <section class="letter section" id="carta">
+      <div class="scroll-paper">
+        <div class="scroll-cap top"></div>
+        <div class="paper-inner">
+          <div class="crown gold">♕</div>
+          <p class="eyebrow">Con gran alegría y el corazón lleno de sueños</p>
+          <h2>Querida familia y amigos</h2>
+          <p class="letter-copy">Hay momentos que llegan una sola vez en la vida se convierten en recuerdos para toda la vida y este es,sin duda uno de los mas especiales para mi despues de tantos sueños,ilusiones y recuerdos,ha llegado el momento de celebrar mix XV años y comenzar una nueva estapa.</p>
+          <h3 class="script-name">Dalba Fernanda</h3>
+          <p class="letter-copy">Te invito a celebrar mis XV años, con una noche mágica llena de emociones, alegría y mucho amor.</p>
+          <p class="honor">¡Será un honor contar contigo!</p>
+          <div class="flourish">♡ ❧ ♡</div>
+          <p class="date-line">Sábado 12 de diciembre de 2026</p>
+          <button class="round-down" data-scroll="#galeria" aria-label="Continuar">↓</button>
+        </div>
+        <div class="scroll-cap bottom"></div>
+      </div>
+    </section>
+
+    <section class="gallery section" id="galeria">
+      <div class="section-heading">
+        <div class="crown gold">♕</div>
+        <p class="eyebrow">Momentos que quiero compartir contigo</p>
+        <h2>Un recuerdo, mil emociones</h2>
+      </div>
+      <div class="gallery-frame">
+        <button class="gallery-arrow prev" id="prevPhoto" aria-label="Foto anterior">‹</button>
+        <img id="galleryPhoto" src="img/img1.jpeg" alt="Fotografía de celebración">
+
+        <button class="gallery-arrow next" id="nextPhoto" aria-label="Foto siguiente">›</button>
+      </div>
+      <div class="dots" id="dots"><button class="dot active" aria-label="Foto 1"></button><button class="dot" aria-label="Foto 2"></button><button class="dot" aria-label="Foto 3"></button></div>
+      <p class="gallery-hint">Una pequeña galería de recuerdos</p>
+    </section>
+
+    <section class="details section" id="detalles">
+      <div class="section-heading">
+        <div class="crown gold">♕</div>
+        <p class="eyebrow">Quiero celebrar contigo</p>
+        <h2>Cuenta Regresiva</h2>
+        <p class="subheading">¡No faltes a esta fecha tan importante!</p>
+      </div>
+      <div class="detail-grid">
+        <article class="detail-card"><span>▦</span><small>FECHA</small><strong>Sáb. 19 Dic.</strong><small>2026</small></article>
+        <article class="detail-card"><span>◷</span><small>HORA</small><strong>19:00 Hrs.</strong><small>Recepción</small></article>
+        <article class="detail-card"><span>⌖</span><small>LUGAR</small><strong>Salón de eventos Tiquipaya</strong><small>EL Paso</small></article>
+      </div>
+<a class="primary-btn maps-btn" href="ubicacion.html">
+    ⌖ &nbsp; Ver ubicación
+</a>      <div class="countdown-card">
+    <h3>Cuenta regresiva</h3>
+
+    <div class="countdown" id="countdown">
+        <div><strong id="days">--</strong><span>Días</span></div>
+        <div><strong id="hours">--</strong><span>Horas</span></div>
+        <div><strong id="minutes">--</strong><span>Min</span></div>
+        <div><strong id="seconds">--</strong><span>Seg</span></div>
+    </div>
+</div>
+
+<p class="dress-code">
+    Código de vestimenta: <strong>Formal</strong>
+</p>
+    </section>
+<section class="rsvp section" id="confirmar">
+  <div class="section-heading">
+    <div class="crown gold">♕</div>
+    <p class="eyebrow">Tu presencia hará este día inolvidable</p>
+    <h2>Confirma tu asistencia</h2>
+    <p class="subheading">
+      Tu respuesta nos ayudará a organizar este día tan especial.
+    </p>
+  </div>
+
+  <form class="rsvp-form" id="formAsistencia">
+
+    <label>
+      Nombre completo
+      <input type="text" name="nombre"
+        placeholder="Escribe tu nombre"
+        maxlength="100" required>
+    </label>
+
+    <fieldset>
+      <legend>¿Podrás asistir?</legend>
+
+      <label class="choice">
+        <input type="radio" name="asistencia"
+          value="Si asistire" required>
+        Sí, asistiré
+      </label>
+
+      <label class="choice">
+        <input type="radio" name="asistencia"
+          value="No asistire">
+        No podré asistir
+      </label>
+    </fieldset>
+
+    <label>
+      Número de acompañantes
+      <select name="acompanantes">
+        <option value="0">Solo yo</option>
+        <option value="1">1 acompañante</option>
+        <option value="2">2 acompañantes</option>
+        <option value="3">3 acompañantes</option>
+        <option value="4">4 acompañantes</option>
+      </select>
+    </label>
+
+    <label>
+      Mensaje (opcional)
+      <textarea name="mensaje" rows="3"
+        maxlength="500"
+        placeholder="Déjame un mensaje..."></textarea>
+    </label>
+
+    <button class="primary-btn submit-btn"
+      type="submit" id="btnEnviar">
+      ➤ Confirmar asistencia
+    </button>
+
+    <p class="form-note" id="respuesta"></p>
+
+  </form>
+</section>
+
+   
+    <!-- CIERRE: recorte inferior de la imagen original -->
+    <footer class="pie" aria-label="Cierre decorativo">
+      <div class="texto-pie">
+        <strong>Los colores celeste y plateado estan reservados exclusivamente para la Quinceañera.<b>Agradecemos de antemano no utilizarlos.</strong>
+      </div>
+    </footer>
+  </main>
+  <script src="js/formulario.js"></script>
+    <footer class="thanks section">
+      <div class="crown">♕</div>
+      <p class="eyebrow">Gracias por acompañarme</p>
+      <h2>¡Te espero!</h2>
+      <p>Tu presencia hará que mis XV años sean aún más inolvidables.</p>
+      <div class="flourish">♡ ───── ❦ ───── ♡</div>
+      <h3 class="script-name">Dalba Fernanda</h3>
+    </footer>
+  </main>
+  <script src="app.js"></script>
+  <script src="musica.js"></script>
+  <script src="cuenta.js"></script>
+  <script src="animaciones.js"></script>
+</body>
+</html>

@@ -1,0 +1,270 @@
+
+/* =====================================
+   PORTADA CELESTE - XV DANIELA
+===================================== */
+
+.cover {
+    min-height: 100vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    padding: 45px 20px;
+    background: linear-gradient(
+        135deg,
+        #d9edff,
+        #ffffff,
+        #b9dcfa
+    );
+}
+
+/* Marco exterior */
+.cover::before {
+    content: "";
+    position: absolute;
+    inset: 15px;
+    border: 3px double #b99550;
+    border-radius: 18px;
+    pointer-events: none;
+}
+
+/* Marco interior */
+.cover::after {
+    content: "";
+    position: absolute;
+    inset: 24px;
+    border: 1px solid #82b8df;
+    border-radius: 13px;
+    pointer-events: none;
+}
+
+.cover-glow {
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    border-radius: 50%;
+    background: radial-gradient(
+        circle,
+        #ffffffc9,
+        transparent 70%
+    );
+    pointer-events: none;
+}
+
+.cover-content {
+    position: relative;
+    z-index: 2;
+    width: min(100%, 650px);
+    padding: 45px 25px;
+    text-align: center;
+    border: 1px solid #d5b46f;
+    border-radius: 22px;
+    background: linear-gradient(
+        145deg,
+        #ffffffef,
+        #edf6ffed
+    );
+    box-shadow:
+        0 20px 60px #17467b30,
+        inset 0 0 0 7px #fff9,
+        inset 0 0 0 8px #d9bd7b80;
+}
+
+/* Decoración de esquinas */
+.cover-content::before,
+.cover-content::after {
+    content: "❀";
+    position: absolute;
+    color: #6da4d8;
+    font-size: 45px;
+    opacity: .8;
+}
+
+.cover-content::before {
+    top: 10px;
+    left: 15px;
+}
+
+.cover-content::after {
+    bottom: 10px;
+    right: 15px;
+}
+
+/* Textos */
+.cover h1 {
+    color: #17447f;
+    font-family: "Great Vibes", cursive;
+    font-size: clamp(3.5rem, 9vw, 6rem);
+    font-weight: 400;
+}
+
+.cover .eyebrow {
+    color: #668bb9;
+    letter-spacing: 3px;
+}
+
+.cover .crown {
+    color: #c89b4d;
+    font-size: 45px;
+}
+
+.cover .flourish {
+    color: #c89b4d;
+}
+
+/* Sobre */
+.envelope-wrap {
+    width: min(100%, 440px);
+    height: 260px;
+    margin: 15px auto;
+    display: grid;
+    place-items: center;
+}
+
+.envelope {
+    position: relative;
+    width: 100%;
+    height: 220px;
+    background: linear-gradient(
+        145deg,
+        #ffffff,
+        #dceaff
+    );
+    border: 2px solid #d5b46f;
+    border-radius: 8px;
+    box-shadow: 0 18px 25px #164b7d28;
+}
+
+.envelope-flap {
+    background: linear-gradient(
+        160deg,
+        #ffffff,
+        #c9e0fa
+    );
+}
+
+.envelope-front {
+    background: linear-gradient(
+        145deg,
+        #fdfdff,
+        #d9eaff
+    );
+}
+
+.seal {
+    background: radial-gradient(
+        circle at 35% 30%,
+        #3d83ce,
+        #123a78 70%
+    );
+    border: 4px double #e6c77f;
+    color: #fff0c8;
+    box-shadow: 0 5px 10px #123b7845;
+}
+
+.envelope-note {
+    color: #315d91;
+}
+
+/* Botón */
+.cover .primary-btn {
+    background: linear-gradient(
+        135deg,
+        #17417e,
+        #3479c4,
+        #17417e
+    );
+    border: 2px solid #e7c77e;
+    color: white;
+    border-radius: 50px;
+    box-shadow: 0 8px 20px #17467b45;
+}
+
+.cover .primary-btn:hover {
+    transform: translateY(-3px);
+}
+
+/* Mariposas */
+.petal {
+    position: absolute;
+    z-index: 2;
+    font-size: 55px;
+    color: #438bc8;
+    filter: drop-shadow(0 5px 8px #1c579b35);
+    animation: mariposaFlota 5s ease-in-out infinite;
+}
+
+.petal-one {
+    top: 12%;
+    left: 7%;
+}
+
+.petal-two {
+    bottom: 12%;
+    right: 7%;
+    animation-delay: -2s;
+}
+
+@keyframes mariposaFlota {
+    0%, 100% {
+        transform: translateY(0) rotate(-10deg);
+    }
+    50% {
+        transform: translateY(-15px) rotate(10deg);
+    }
+}
+
+/* Responsive */
+@media(max-width:600px) {
+    .cover {
+        padding: 30px 12px;
+    }
+
+    .cover-content {
+        padding: 40px 17px;
+    }
+
+    .envelope-wrap {
+        height: 220px;
+    }
+
+    .envelope {
+        height: 170px;
+    }
+
+    .petal {
+        font-size: 35px;
+    }
+
+    .cover::before {
+        inset: 7px;
+    }
+
+    .cover::after {
+        inset: 14px;
+    }
+}
+
+/* PRUEBA DE COLOR: DEBE VERSE CELESTE */
+
+body .cover.section {
+    background: linear-gradient(
+        135deg,
+        #c5e5ff,
+        #ffffff,
+        #a9d5ff
+    ) !important;
+}
+
+body .cover .cover-content {
+    background: #f4faff !important;
+    border: 3px double #c89b4d !important;
+}
+
+body .cover .petal {
+    display: block !important;
+    color: #287fc1 !important;
+    font-size: 65px !important;
+    opacity: 1 !important;
+}
